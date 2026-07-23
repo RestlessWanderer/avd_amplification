@@ -102,11 +102,11 @@ repo/
         *.cfg
 ```
 
-The role uses `inventory_dir` to locate `group_vars/` and `intended/configs/`, and resolves `global_vars/` relative to the repository root via `inventory_dir/../../global_vars/`.
+The role uses `inventory_dir` to locate `group_vars/` and `intended/configs/`, and look for `global_vars/` based on your inputs in ansible.cfg.
 
 ## Output
 
-The report is written to `avd_intent_report.md` in the repository root. It is self-contained Markdown with embedded HTML for the side-by-side layout — no external dependencies, works offline.
+The report is written to `avd_amplification/avd_intent_report.md` in the site structure. It is self-contained Markdown with embedded HTML for the side-by-side layout — no external dependencies, works offline.
 
 ## License
 
